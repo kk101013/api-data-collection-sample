@@ -1,0 +1,8 @@
+APIデータ収集レポート
+====================================
+- 入力件数      : 5 件
+- API取得       : 5 件
+- フォールバック : 0 件
+- 取得失敗      : 0 件
+- 出力CSV       : postal_addresses.csv
+- 出力Excel     : postal_addresses.xlsx
